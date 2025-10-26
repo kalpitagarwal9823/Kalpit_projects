@@ -1,0 +1,5 @@
+301,Kalpit,student
+101,John Doe,student
+102,Jane Smith,student
+201,Anna Black,librarian
+202,Mark White,librarian
